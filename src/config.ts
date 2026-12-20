@@ -391,7 +391,7 @@ const config = {
       image: "/vaartalap.png",
       name: "Vaartalap: AI Translation and Transcription",
     },
-    audio_a_book{
+    audio_a_book: {
       image: "/audio_a_book.png",
       name: "Audio a book: Stories, brought to life",
     },
